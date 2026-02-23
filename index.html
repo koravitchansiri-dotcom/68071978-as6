@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AS6 68071978 KoravitChansiri</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<button id="backToTop">↑</button>
+
+<script>
+  const btn = document.getElementById("backToTop");
+
+  window.onscroll = () => {
+    btn.style.display = window.scrollY > 300 ? "block" : "none";
+  };
+
+  btn.onclick = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+</script>
+<script>
+  const btn = document.getElementById("backToTop");
+
+  window.onscroll = () => {
+    btn.style.display = window.scrollY > 300 ? "block" : "none";
+  };
+
+  btn.onclick = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  // SEARCH FILTER
+  const search = document.getElementById("searchInput");
+  const cards = document.querySelectorAll(".card");
+
+  search.addEventListener("input", () => {
+    const value = search.value.toLowerCase();
+
+    cards.forEach(card => {
+      const title = card.querySelector(".game-title").textContent.toLowerCase();
+      card.style.display = title.includes(value) ? "block" : "none";
+    });
+  });
+</script>
+
+<body>
+
+  <header>
+    <div class="logo">FakeSteam</div>
+    <nav>
+      <a href="#">Store</a>
+      <a href="#">Library</a>
+      <a href="#">Community</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to FakeSteam</h1>
+      <p>Discover and buy amazing games today</p>
+      <button>Browse Store</button>
+    </div>
+  </section>
+
+  <section class="intro">
+    <h2>Your Ultimate Game Store</h2>
+    <p>เลือกซื้อเกมคุณภาพจากหลากหลายแนว ทั้ง RPG, Action, Survival และ Racing ในราคาสุดคุ้ม!</p>
+  </section>
+
+  <section class="gallery">
+    <img src="image/cyberpunk.jpg">
+    <img src="image/eldenring.jpg">
+    <img src="image/reddead.jpg">
+    <img src="image/gta.jpg">
+  </section>
+
+<div class="search-box">
+  <input type="text" id="searchInput" placeholder="Search games...">
+</div>
+
+  <section class="cards">
+
+    <div class="card">
+      <img src="image/eldenring.jpg">
+      <h3>Elden Ring</h3>
+      <p>Open-world RPG สุดโหด</p>
+      <span class="price">฿1,590</span>
+      <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="image/cyberpunk.jpg">
+      <h3>Cyberpunk 2077</h3>
+      <p>FPS โลกอนาคต Open World</p>
+      <span class="price">฿1,199</span>
+      <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="image/gta.jpg">
+      <h3>GTA V</h3>
+      <p>เกม Open-world ระดับตำนาน</p>
+      <span class="price">฿699</span>
+      <button>Buy Now</button>
+    </div>
+
+    <div class="card">
+      <img src="image/reddead.jpg">
+      <h3>Red Dead Redemption 2</h3>
+      <p>คาวบอย Open-world สมจริง</p>
+      <span class="price">฿899</span>
+      <button>Buy Now</button>
+    </div>
+
+  </section>
+
+<footer>
+  <p>FakeSteam © 2026</p>
+  <p>จัดทำโดย 68071978 กรวิชญ์ จันศิริ</p>
+
+  <div class="social">
+    <a href="#">
+      <img src="image/icons8-facebook-logo-48.png" alt="Facebook">
+    </a>
+
+    <a href="#">
+      <img src="image/icons8-youtube-48.png" alt="YouTube">
+    </a>
+
+    <a href="#">
+      <img src="image/icons8-discord-48.png" alt="Discord">
+    </a>
+  </div>
+</footer>
+
+</body>
+</html>
